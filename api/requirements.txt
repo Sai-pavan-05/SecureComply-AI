@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+requests
+google-generativeai
+reportlab
+psycopg2-binary
+python-multipart
+email-validator
